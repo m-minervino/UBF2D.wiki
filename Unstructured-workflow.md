@@ -1,0 +1,7 @@
+Although **UBF2D** is a structured code, it can be used to post-process CFD solutions obtained by unstructured flow solvers, provided the aerofoil mesh was original generated in a structured way. This was done, for example, by Minervino and Tognaccini ([HFF2024](https://doi.org/10.1108/HFF-06-2023-0350) and [PoF2024](https://doi.org/10.1063/5.0164384)) who combined **UBF2D** with the public-domain flow solver included in the suite **[SU2](https://su2code.github.io/)**.
+
+Indeed, when a structured mesh is initially generated around an aerofoil shape, indexing information is available on all grid nodes. This information is however lost when the grid is converted into the (unordered) format required by unstructured solvers. For example, in the references cited above, computational grids were generated using the open-source sowftware **[CONSTRUCT2D](https://sourceforge.net/projects/construct2d/)** and then converted in **SU2** native format using the **[P2D2SU2](https://github.com/m-minervino/P2D2SU2)** toolbox.
+
+Nevertheless, flow-field solution data obtained on such grids by unstructured solvers, can be easily converted back to ordered, recovering known index information from the original mesh file and mapping those data onto the CFD solution. This can be performed, for example, using the **[UNS2STR](https://github.com/m-minervino/UNS2STR)** tool, for either fixed or moving grid problems.
+
+The resulting structured CFD solution files can then be regularly provided to **UBF2D** as an input.

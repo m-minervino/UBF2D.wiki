@@ -1,0 +1,3 @@
+The **UBF2D** open-source project was promoted by [***C.I.R.A.*** *SCpA* - ***Italian Aerospace Research Centre***](https://www.cira.it/en/) and by the [***University of Naples Federico II - Industrial Engineering department***](http://www.dii.unina.it/?&lang=en).
+
+In particular, the developer would like to thank *Prof. Renato Tognaccini* and *Dr. Domenico Quagliarella*, for their continous support and efforts in supporting this public-domain software.
